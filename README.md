@@ -3,8 +3,6 @@
 I build drivers, desktop shells and tools for **macOS** and **Linux**, mostly around AMD hardware.
 I post Linux videos on YouTube: [LinuxLifeX](https://www.youtube.com/@LinuxLifeX).
 
-**Türkçe:** macOS ve Linux için sürücüler, masaüstü kabukları ve araçlar yapıyorum; çoğu AMD donanımı üzerine.
-
 ## 🖥️ macOS: AMD RDNA4 graphics driver
 
 | Project | What it is |
@@ -33,14 +31,7 @@ I post Linux videos on YouTube: [LinuxLifeX](https://www.youtube.com/@LinuxLifeX
 
 ## 📜 Two poems I love
 
-**Bu Havalarda** (*In This Weather*), Orhan Veli Kanık
-
-> İçkiye benzer bir şey var bu havalarda.<br>
-> Kötü ediyor insanı, kötü...<br>
-> Hele bir hasretlik oldu mu serde;<br>
-> Sevdiğin başka yerde,<br>
-> Sen başka yerde;<br>
-> Dertli ediyor insanı, dertli.
+**In This Weather**, Orhan Veli Kanık
 
 > There is something like wine in this weather.<br>
 > It does a man harm, such harm...<br>
@@ -49,14 +40,7 @@ I post Linux videos on YouTube: [LinuxLifeX](https://www.youtube.com/@LinuxLifeX
 > You somewhere else;<br>
 > It fills a man with sorrow, such sorrow.
 
-**Yalnızlık** (*Loneliness*), Orhan Veli Kanık
-
-> Bilmezler yalnız yaşamayanlar,<br>
-> Nasıl korku verir sessizlik insana;<br>
-> İnsan nasıl konuşur kendisiyle;<br>
-> Nasıl koşar aynalara,<br>
-> Bir cana hasret,<br>
-> Bilmezler...
+**Loneliness**, Orhan Veli Kanık
 
 > Those who do not live alone cannot know<br>
 > how silence can frighten a man;<br>
@@ -74,4 +58,4 @@ I post Linux videos on YouTube: [LinuxLifeX](https://www.youtube.com/@LinuxLifeX
 >
 > **Send USDT on the TRC20 (Tron) network only; funds sent on another network can be lost.**
 >
-> **YouTube:** my channel, [LinuxLifeX](https://www.youtube.com/@LinuxLifeX) · **Türkçe:** YouTube kanalım: [LinuxLifeX](https://www.youtube.com/@LinuxLifeX)
+> **YouTube:** my channel, [LinuxLifeX](https://www.youtube.com/@LinuxLifeX)

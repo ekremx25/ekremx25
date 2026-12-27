@@ -1,4 +1,4 @@
-<img src="assets/ekrem.jpg" width="100%" alt="Ekrem · macOS and Linux">
+<img src="assets/ekremx25.jpg" width="100%" alt="Ekremx25 · macOS and Linux">
 
 <div align="center">
 

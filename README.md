@@ -1,35 +1,58 @@
-# Hi, I'm Ekrem 👋
+<img src="assets/ekrem.jpg" width="100%" alt="Ekrem · macOS and Linux">
 
-I build drivers, desktop shells and tools for **macOS** and **Linux**, mostly around AMD hardware.
-I post Linux videos on YouTube: [LinuxLifeX](https://www.youtube.com/@LinuxLifeX).
+<div align="center">
 
-## 🖥️ macOS: AMD RDNA4 graphics driver
+**I build graphics drivers for AMD hardware, Wayland desktops and tools for Linux and macOS.**
 
-| Project | What it is |
+[![X · @EkremGullulu](https://img.shields.io/badge/Follow-%40EkremGullulu-101827?style=flat-square&logo=x&logoColor=white)](https://x.com/EkremGullulu)
+[![YouTube · LinuxLifeX](https://img.shields.io/badge/YouTube-LinuxLifeX-C8233D?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@LinuxLifeX)
+[![GitHub repositories](https://img.shields.io/badge/GitHub-All_projects-087C78?style=flat-square&logo=github&logoColor=white)](https://github.com/ekremx25?tab=repositories)
+
+</div>
+
+## Selected projects
+
+<a href="https://github.com/ekremx25/9070XT-9060XT-Hackintosh-macOS"><img align="left" width="50" src="https://raw.githubusercontent.com/ekremx25/9070XT-9060XT-Hackintosh-macOS/main/docs/images/mark.svg" alt=""></a>
+
+**[RDNA 4 for macOS](https://github.com/ekremx25/9070XT-9060XT-Hackintosh-macOS)** &nbsp; [![GitHub stars](https://img.shields.io/github/stars/ekremx25/9070XT-9060XT-Hackintosh-macOS?style=flat-square&color=BB3457)](https://github.com/ekremx25/9070XT-9060XT-Hackintosh-macOS/stargazers) &nbsp; [↗ Latest release](https://github.com/ekremx25/9070XT-9060XT-Hackintosh-macOS/releases/latest)
+
+Bring Metal, display output and hardware video to Radeon RX 9070 series and RX 9060 XT Hackintosh systems running macOS Tahoe.
+
+<a href="https://github.com/ekremx25/quickshell"><img align="left" width="50" src="https://raw.githubusercontent.com/ekremx25/quickshell/main/docs/brand/mark.svg" alt=""></a>
+
+**[Quickshell](https://github.com/ekremx25/quickshell)** &nbsp; [![GitHub stars](https://img.shields.io/github/stars/ekremx25/quickshell?style=flat-square&color=087C78)](https://github.com/ekremx25/quickshell/stargazers) &nbsp; [↗ CLI guide](https://github.com/ekremx25/quickshell/blob/main/docs/CLI.md)
+
+Arrange panels across monitors and match your desktop to your wallpaper on Hyprland, Niri or MangoWC.
+
+<a href="https://github.com/ekremx25/linux-download-manager"><img align="left" width="50" src="https://raw.githubusercontent.com/ekremx25/linux-download-manager/main/src-tauri/icons/icon.png" alt=""></a>
+
+**[Linux Download Manager](https://github.com/ekremx25/linux-download-manager)** &nbsp; [![GitHub stars](https://img.shields.io/github/stars/ekremx25/linux-download-manager?style=flat-square&color=6949B6)](https://github.com/ekremx25/linux-download-manager/stargazers) &nbsp; [↗ Latest release](https://github.com/ekremx25/linux-download-manager/releases/latest)
+
+Send downloads from your browser to a Rust and Tauri app with parallel transfers and yt-dlp integration on Linux and macOS.
+
+## 🖥️ Desktop setups
+
+| Environment | What you can do |
 |---|---|
-| [**9070XT-9060XT-Hackintosh-macOS**](https://github.com/ekremx25/9070XT-9060XT-Hackintosh-macOS) | macOS driver for the **RX 9070 / 9070 XT and RX 9060 XT**: kernel driver, display, Metal, video decode/encode, one-click installer. [Latest release](https://github.com/ekremx25/9070XT-9060XT-Hackintosh-macOS/releases/latest) |
-| [9070XT-Hackintosh-macOS27](https://github.com/ekremx25/9070XT-Hackintosh-macOS27) | The same driver for macOS 27 (Golden Gate) on NullMoth Liberator |
-| [phonecam](https://github.com/ekremx25/phonecam) | Use an Android phone as a webcam, microphone and speaker on macOS over Wi-Fi |
+| [Hyprland](https://github.com/ekremx25/Hyprland) | Install an Arch Linux desktop with Quickshell and my dotfiles. |
+| [Niri](https://github.com/ekremx25/niri) | Set up a scrollable desktop on Arch Linux or CachyOS. |
+| [MangoWC](https://github.com/ekremx25/mango-auto-layout) | Arrange connected displays automatically. |
+| [macOS 27](https://github.com/ekremx25/9070XT-Hackintosh-macOS27) | Explore the separate RDNA 4 driver port for Golden Gate. |
 
-## 🐧 Linux desktop
+## 🧰 Tools and guides
 
-| Project | What it is |
-|---|---|
-| [**quickshell**](https://github.com/ekremx25/quickshell) | Wayland desktop shell for Hyprland, Niri and MangoWC: bar, dock, Material You theming |
-| [Hyprland](https://github.com/ekremx25/Hyprland) | One-command Arch Linux installer: Hyprland + Quickshell desktop with full dotfiles |
-| [niri](https://github.com/ekremx25/niri) | Portable Niri configuration for Arch Linux and CachyOS with Quickshell |
-| [mango-auto-layout](https://github.com/ekremx25/mango-auto-layout) | Automatic monitor layout for the Mango Wayland compositor |
+| Project | Platform | What it does |
+|---|---|---|
+| [SmartComplete](https://github.com/ekremx25/smartcomplete) | Linux · Wayland | Predicts text across applications. |
+| [ProVCam](https://github.com/ekremx25/provcam) | Linux · ROCm | Replaces camera backgrounds in real time. |
+| [PhoneCam](https://github.com/ekremx25/phonecam) | macOS · Android | Uses a phone as a webcam, microphone and speaker over Wi-Fi. |
+| [NTFS Access](https://github.com/ekremx25/ntfs-access) | macOS | Mounts NTFS drives with read and write access from the menu bar. |
+| [Ryzen 7900X VFIO guide](https://github.com/ekremx25/ryzen-7900x-vfio-guide) | Arch Linux · Windows 11 | Walks through iGPU passthrough, Code 43 and Looking Glass. |
 
-## 🧰 Tools
+---
 
-| Project | What it is |
-|---|---|
-| [**linux-download-manager**](https://github.com/ekremx25/linux-download-manager) | Download manager for Linux and macOS (an IDM alternative): Rust + Tauri, browser extension, yt-dlp |
-| [smartcomplete](https://github.com/ekremx25/smartcomplete) | System-wide text prediction for Linux (Wayland) |
-| [provcam](https://github.com/ekremx25/provcam) | AI virtual camera for Linux with background replacement, AMD ROCm acceleration |
-| [ryzen-7900x-vfio-guide](https://github.com/ekremx25/ryzen-7900x-vfio-guide) | Ryzen 7900X iGPU VFIO passthrough on Arch Linux: Code 43 fix, Looking Glass |
-
-## 📜 Two poems I love
+<details>
+<summary>📜 Two poems I love by Orhan Veli Kanık</summary>
 
 **In This Weather**, Orhan Veli Kanık
 
@@ -49,7 +72,11 @@ I post Linux videos on YouTube: [LinuxLifeX](https://www.youtube.com/@LinuxLifeX
 > longing for a living soul,<br>
 > they cannot know...
 
-> ### Support
+</details>
+
+<details>
+<summary>❤️ Support my work</summary>
+
 > **If this project helps you, a small donation would mean a lot: I'd like to buy a plane ticket to spend New Year's with my family. Thank you! 🙂**
 >
 > **PayPal:** [☕ $5](https://paypal.me/EdenEko/5USD) · [$10](https://paypal.me/EdenEko/10USD) · [$15](https://paypal.me/EdenEko/15USD) · [$20](https://paypal.me/EdenEko/20USD) · [any amount](https://paypal.me/EdenEko)
@@ -59,3 +86,5 @@ I post Linux videos on YouTube: [LinuxLifeX](https://www.youtube.com/@LinuxLifeX
 > **Send USDT on the TRC20 (Tron) network only; funds sent on another network can be lost.**
 >
 > **YouTube:** my channel, [LinuxLifeX](https://www.youtube.com/@LinuxLifeX)
+
+</details>

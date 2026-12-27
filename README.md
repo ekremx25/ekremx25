@@ -12,23 +12,23 @@
 
 ## Selected projects
 
-<a href="https://github.com/ekremx25/9070XT-9060XT-Hackintosh-macOS"><img align="left" width="50" src="https://raw.githubusercontent.com/ekremx25/9070XT-9060XT-Hackintosh-macOS/main/docs/images/mark.svg" alt=""></a>
-
-**[RDNA 4 for macOS](https://github.com/ekremx25/9070XT-9060XT-Hackintosh-macOS)** &nbsp; [![GitHub stars](https://img.shields.io/github/stars/ekremx25/9070XT-9060XT-Hackintosh-macOS?style=flat-square&color=BB3457)](https://github.com/ekremx25/9070XT-9060XT-Hackintosh-macOS/stargazers) &nbsp; [↗ Latest release](https://github.com/ekremx25/9070XT-9060XT-Hackintosh-macOS/releases/latest)
-
-Bring Metal, display output and hardware video to Radeon RX 9070 series and RX 9060 XT Hackintosh systems running macOS Tahoe.
-
-<a href="https://github.com/ekremx25/quickshell"><img align="left" width="50" src="https://raw.githubusercontent.com/ekremx25/quickshell/main/docs/brand/mark.svg" alt=""></a>
-
-**[Quickshell](https://github.com/ekremx25/quickshell)** &nbsp; [![GitHub stars](https://img.shields.io/github/stars/ekremx25/quickshell?style=flat-square&color=087C78)](https://github.com/ekremx25/quickshell/stargazers) &nbsp; [↗ CLI guide](https://github.com/ekremx25/quickshell/blob/main/docs/CLI.md)
-
-Arrange panels across monitors and match your desktop to your wallpaper on Hyprland, Niri or MangoWC.
-
-<a href="https://github.com/ekremx25/linux-download-manager"><img align="left" width="50" src="https://raw.githubusercontent.com/ekremx25/linux-download-manager/main/src-tauri/icons/icon.png" alt=""></a>
-
-**[Linux Download Manager](https://github.com/ekremx25/linux-download-manager)** &nbsp; [![GitHub stars](https://img.shields.io/github/stars/ekremx25/linux-download-manager?style=flat-square&color=6949B6)](https://github.com/ekremx25/linux-download-manager/stargazers) &nbsp; [↗ Latest release](https://github.com/ekremx25/linux-download-manager/releases/latest)
-
-Send downloads from your browser to a Rust and Tauri app with parallel transfers and yt-dlp integration on Linux and macOS.
+<table>
+<tr>
+<td align="center" width="68"><a href="https://github.com/ekremx25/9070XT-9060XT-Hackintosh-macOS"><img width="42" src="https://raw.githubusercontent.com/ekremx25/9070XT-9060XT-Hackintosh-macOS/main/docs/images/mark.svg" alt=""></a></td>
+<td><a href="https://github.com/ekremx25/9070XT-9060XT-Hackintosh-macOS"><strong>RDNA 4 for macOS</strong></a><br>Bring Metal, display output and hardware video to Radeon RX 9070 series and RX 9060 XT Hackintosh systems running macOS Tahoe.<br><a href="https://github.com/ekremx25/9070XT-9060XT-Hackintosh-macOS/releases/latest">Latest release ↗</a></td>
+<td width="106" align="center"><a href="https://github.com/ekremx25/9070XT-9060XT-Hackintosh-macOS/stargazers"><img width="88" src="https://img.shields.io/github/stars/ekremx25/9070XT-9060XT-Hackintosh-macOS?style=flat&amp;label=%E2%98%85%20Stars&amp;labelColor=18233D&amp;color=086E69" alt="RDNA 4 for macOS stars"></a></td>
+</tr>
+<tr>
+<td align="center" width="68"><a href="https://github.com/ekremx25/quickshell"><img width="42" src="https://raw.githubusercontent.com/ekremx25/quickshell/main/docs/brand/mark.svg" alt=""></a></td>
+<td><a href="https://github.com/ekremx25/quickshell"><strong>Quickshell</strong></a><br>Arrange panels across monitors and match your desktop to your wallpaper on Hyprland, Niri or MangoWC.<br><a href="https://github.com/ekremx25/quickshell/blob/main/docs/CLI.md">CLI guide ↗</a></td>
+<td width="106" align="center"><a href="https://github.com/ekremx25/quickshell/stargazers"><img width="88" src="https://img.shields.io/github/stars/ekremx25/quickshell?style=flat&amp;label=%E2%98%85%20Stars&amp;labelColor=18233D&amp;color=086E69" alt="Quickshell stars"></a></td>
+</tr>
+<tr>
+<td align="center" width="68"><a href="https://github.com/ekremx25/linux-download-manager"><img width="42" src="https://raw.githubusercontent.com/ekremx25/linux-download-manager/main/src-tauri/icons/icon.png" alt=""></a></td>
+<td><a href="https://github.com/ekremx25/linux-download-manager"><strong>Linux Download Manager</strong></a><br>Send downloads from your browser to a Rust and Tauri app with parallel transfers and yt-dlp integration on Linux and macOS.<br><a href="https://github.com/ekremx25/linux-download-manager/releases/latest">Latest release ↗</a></td>
+<td width="106" align="center"><a href="https://github.com/ekremx25/linux-download-manager/stargazers"><img width="88" src="https://img.shields.io/github/stars/ekremx25/linux-download-manager?style=flat&amp;label=%E2%98%85%20Stars&amp;labelColor=18233D&amp;color=086E69" alt="Linux Download Manager stars"></a></td>
+</tr>
+</table>
 
 ## 🖥️ Desktop setups
 
